@@ -469,3 +469,6 @@ polled_at_utc,bus_id,bus_name,route_id,route_name,lat,lon,heading,last_stop_id,l
 2026-12-02T10:35:00+00:00,69819,#300,10,Purple - West Campus,41.282219,-72.954683,241,1,100 Church Street South,2026-12-02T10:35:01+00:00
 2026-12-02T10:35:00+00:00,69820,#330,10,Purple - West Campus,41.298868,-72.929202,170,1,100 Church Street South,2026-12-02T10:35:01+00:00
 2026-12-02T10:35:00+00:00,69821,#307,8,Pink - VA Hospital / Med School,41.318495,-72.933767,167,109,Quigley Stadium Inbound,2026-12-02T10:35:01+00:00
+2026-12-02T10:40:00+00:00,69819,#300,10,Purple - West Campus,41.25441,-72.99699,51,24,Building 750,2026-12-02T10:39:57+00:00
+2026-12-02T10:40:00+00:00,69820,#330,10,Purple - West Campus,41.290924,-72.921885,212,122,Union Station (S),2026-12-02T10:40:01+00:00
+2026-12-02T10:40:00+00:00,69821,#307,8,Pink - VA Hospital / Med School,41.313266,-72.922518,106,109,Quigley Stadium Inbound,2026-12-02T10:39:11+00:00
