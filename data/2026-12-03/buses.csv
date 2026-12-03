@@ -455,3 +455,6 @@ polled_at_utc,bus_id,bus_name,route_id,route_name,lat,lon,heading,last_stop_id,l
 2026-12-03T10:45:00+00:00,69868,#330,10,Purple - West Campus,41.270951,-72.973429,298,122,Union Station (S),2026-12-03T10:44:59+00:00
 2026-12-03T10:45:00+00:00,69869,#332,9,Green - West Campus,41.278463,-72.963823,242,81,Orange / Bradley (S),2026-12-03T10:45:00+00:00
 2026-12-03T10:45:00+00:00,69870,#307,8,Pink - VA Hospital / Med School,41.311945,-72.919089,128,109,Quigley Stadium Inbound,2026-12-03T10:44:59+00:00
+2026-12-03T10:50:00+00:00,69868,#330,10,Purple - West Campus,41.263666,-72.982149,235,127,West Haven Train Station,2026-12-03T10:50:00+00:00
+2026-12-03T10:50:00+00:00,69869,#332,9,Green - West Campus,41.267064,-72.975313,230,81,Orange / Bradley (S),2026-12-03T10:49:58+00:00
+2026-12-03T10:50:00+00:00,69870,#307,8,Pink - VA Hospital / Med School,41.285769,-72.953923,297,109,Quigley Stadium Inbound,2026-12-03T10:50:00+00:00
