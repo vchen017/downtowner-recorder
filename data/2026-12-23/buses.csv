@@ -459,3 +459,5 @@ polled_at_utc,bus_id,bus_name,route_id,route_name,lat,lon,heading,last_stop_id,l
 2026-12-23T05:00:00+00:00,70792,#43,13,Blue - Night,41.30311,-72.934186,340,43,Congress / Cedar,2026-12-23T04:59:54+00:00
 2026-12-23T10:25:00+00:00,70795,#307,8,Pink - VA Hospital / Med School,41.331809,-72.935235,179,109,Quigley Stadium Inbound,2026-12-23T10:24:59+00:00
 2026-12-23T10:25:00+00:00,70796,#301,10,Purple - West Campus,41.303133,-72.934185,0,0,,2026-12-23T10:22:46+00:00
+2026-12-23T10:30:00+00:00,70795,#307,8,Pink - VA Hospital / Med School,41.315928,-72.929107,149,109,Quigley Stadium Inbound,2026-12-23T10:30:00+00:00
+2026-12-23T10:30:00+00:00,70796,#301,10,Purple - West Campus,41.303133,-72.934185,0,0,,2026-12-23T10:22:46+00:00
