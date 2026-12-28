@@ -161,3 +161,5 @@ polled_at_utc,bus_id,bus_name,route_id,route_name,lat,lon,heading,last_stop_id,l
 2026-12-28T17:20:00+00:00,70860,#332,8,Pink - VA Hospital / Med School,41.304598,-72.934438,29,124,VA Entrance Outbound,2026-12-28T17:19:57+00:00
 2026-12-28T17:25:00+00:00,70859,#326,8,Pink - VA Hospital / Med School,41.283466,-72.961203,59,125,VA Hospital,2026-12-28T17:24:57+00:00
 2026-12-28T17:25:00+00:00,70860,#332,8,Pink - VA Hospital / Med School,41.2994,-72.942184,251,44,Congress / Howard,2026-12-28T17:25:00+00:00
+2026-12-28T17:30:00+00:00,70859,#326,8,Pink - VA Hospital / Med School,41.293011,-72.954243,339,124,VA Entrance Outbound,2026-12-28T17:29:58+00:00
+2026-12-28T17:30:00+00:00,70860,#332,8,Pink - VA Hospital / Med School,41.287001,-72.950845,135,60,Front / Rt 1 (S),2026-12-28T17:29:54+00:00
