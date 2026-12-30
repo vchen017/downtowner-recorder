@@ -97,3 +97,5 @@ polled_at_utc,bus_id,bus_name,route_id,route_name,lat,lon,heading,last_stop_id,l
 2026-12-30T14:25:00+00:00,70870,#332,8,Pink - VA Hospital / Med School,41.286243,-72.954451,69,124,VA Entrance Outbound,2026-12-30T14:24:59+00:00
 2026-12-30T14:30:00+00:00,70871,#326,8,Pink - VA Hospital / Med School,41.297549,-72.946862,269,44,Congress / Howard,2026-12-30T14:29:58+00:00
 2026-12-30T14:30:00+00:00,70870,#332,8,Pink - VA Hospital / Med School,41.301015,-72.942279,52,59,Front / Rt 1 (N),2026-12-30T14:30:00+00:00
+2026-12-30T14:35:00+00:00,70871,#326,8,Pink - VA Hospital / Med School,41.285819,-72.952925,241,109,Quigley Stadium Inbound,2026-12-30T14:34:54+00:00
+2026-12-30T14:35:00+00:00,70870,#332,8,Pink - VA Hospital / Med School,41.303815,-72.934991,42,149,York / Cedar,2026-12-30T14:34:53+00:00
