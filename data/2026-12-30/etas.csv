@@ -839,3 +839,27 @@ polled_at_utc,stop_id,stop_name,route_id,route_name,bus_id,bus_name,eta_minutes,
 2026-12-30T13:20:00+00:00,125,VA Hospital,8,Pink - VA Hospital / Med School,70871,#326,0,2026-12-30T13:20:02+00:00
 2026-12-30T13:20:00+00:00,149,York / Cedar,8,Pink - VA Hospital / Med School,70870,#332,30,2026-12-30T13:20:02+00:00
 2026-12-30T13:20:00+00:00,149,York / Cedar,8,Pink - VA Hospital / Med School,70871,#326,14,2026-12-30T13:20:02+00:00
+2026-12-30T13:25:00+00:00,43,Congress / Cedar,8,Pink - VA Hospital / Med School,70870,#332,33,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,43,Congress / Cedar,8,Pink - VA Hospital / Med School,70871,#326,18,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,44,Congress / Howard,8,Pink - VA Hospital / Med School,70870,#332,34,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,44,Congress / Howard,8,Pink - VA Hospital / Med School,70871,#326,19,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,46,Davenport / Howard,8,Pink - VA Hospital / Med School,70870,#332,24,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,46,Davenport / Howard,8,Pink - VA Hospital / Med School,70871,#326,9,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,59,Front / Rt 1 (N),8,Pink - VA Hospital / Med School,70870,#332,19,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,59,Front / Rt 1 (N),8,Pink - VA Hospital / Med School,70871,#326,4,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,60,Front / Rt 1 (S),8,Pink - VA Hospital / Med School,70870,#332,2,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,60,Front / Rt 1 (S),8,Pink - VA Hospital / Med School,70871,#326,24,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,72,LEPH / 60 College,8,Pink - VA Hospital / Med School,70870,#332,32,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,72,LEPH / 60 College,8,Pink - VA Hospital / Med School,70871,#326,17,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,109,Quigley Stadium Inbound,8,Pink - VA Hospital / Med School,70870,#332,3,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,109,Quigley Stadium Inbound,8,Pink - VA Hospital / Med School,70871,#326,24,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,110,Quigley Stadium Outbound,8,Pink - VA Hospital / Med School,70870,#332,18,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,110,Quigley Stadium Outbound,8,Pink - VA Hospital / Med School,70871,#326,3,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,123,VA Entrance Inbound,8,Pink - VA Hospital / Med School,70870,#332,7,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,123,VA Entrance Inbound,8,Pink - VA Hospital / Med School,70871,#326,28,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,124,VA Entrance Outbound,8,Pink - VA Hospital / Med School,70870,#332,15,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,124,VA Entrance Outbound,8,Pink - VA Hospital / Med School,70871,#326,36,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,125,VA Hospital,8,Pink - VA Hospital / Med School,70870,#332,10,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,125,VA Hospital,8,Pink - VA Hospital / Med School,70871,#326,31,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,149,York / Cedar,8,Pink - VA Hospital / Med School,70870,#332,25,2026-12-30T13:25:01+00:00
+2026-12-30T13:25:00+00:00,149,York / Cedar,8,Pink - VA Hospital / Med School,70871,#326,10,2026-12-30T13:25:01+00:00
